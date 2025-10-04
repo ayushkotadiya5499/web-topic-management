@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Local Data
+topics.db
+uploads/
+
+# IDE files
+.vscode/
+.idea/
